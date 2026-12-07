@@ -74,9 +74,9 @@ const App = () => {
     }
     setHistory((prev) => ({
       ...prev,
-      [today]: { water: total, sugar: sugarGrams, goal: dailyGoal }
+      [today]: { water: waterTotal, sugar: sugarGrams, goal: dailyGoal }
     }))
-  }, [total, sugarGrams, dailyGoal])
+  }, [waterTotal, sugarGrams, dailyGoal])
 
   return (
     <main className='min-h-screen pb-4 bg-sky-200'>
@@ -86,7 +86,7 @@ const App = () => {
       {activeTab === 'today' && (
         <div className='max-w-5xl mx-auto'>
           <div className='grid md:grid-cols-2'>
-            {dailyGoal !== null && <GoalCard dailyGoal={dailyGoal} total={total} setDailyGoal={setDailyGoal} />}
+            {dailyGoal !== null && <GoalCard dailyGoal={dailyGoal} total={waterTotal} setDailyGoal={setDailyGoal} />}
             {dailyGoal !== null && <AddDrink addDrink={addDrink} selectedFlavor={selectedFlavor} setSelectedFlavor={setSelectedFlavor} />}
           </div>
           {dailyGoal !== null && <SugarSkipped sugarGrams={sugarGrams} />}
