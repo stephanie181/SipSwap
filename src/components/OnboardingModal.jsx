@@ -1,4 +1,4 @@
-import { use, useState } from "react"
+import { useState } from "react"
 
 const OnboardingModal = ({ setDailyGoal }) => {
     const [age, setAge] = useState('')
@@ -8,7 +8,7 @@ const OnboardingModal = ({ setDailyGoal }) => {
     const [activityLevel, setActivityLevel] = useState('low')
     const [error, setError] = useState('')
     const handleSumbit = () => {
-        if (weight ==='' || age === '') {
+        if (weight === '' || age === '') {
             setError("Please enter your weight and age")
             return
         }
@@ -26,47 +26,47 @@ const OnboardingModal = ({ setDailyGoal }) => {
         } else if (Number(age) > 55) {
             ageMultiplier = 0.5
         }
-        setDailyGoal(Number(weight) * ageMultiplier + activityExtra)
+        setDailyGoal(Math.round(Number(weight) * ageMultiplier + activityExtra))
     }
     return (
-        <div>
-            <h2>Welcome to SipSwap</h2>
-             {error && <p className="text-red-500">{error}</p>}
-            <input
+        <div className="bg-white rounded-xl shadow p-6 mt-10 max-w-md mx-auto flex flex-col gap-3">
+            <h2 className="text-center font-bold font-mono text-2xl text-sky-600">Welcome to SipSwap</h2>
+            {error && <p className="text-red-500">{error}</p>}
+            <input className="border border-gray-400 rounded-lg px-3 py-2 text-center"
                 type="number"
                 value={age}
                 onChange={(e) => setAge(e.target.value)}
                 placeholder="Age in whole number"
             />
 
-            <input
+            <input className="border border-gray-400 rounded-lg px-3 py-2 text-center"
                 type="number"
                 value={heightFeet}
                 onChange={(e) => setHeightFeet(e.target.value)}
                 placeholder="height in feet"
             />
 
-            <input
+            <input className="border border-gray-400 rounded-lg px-3 py-2 text-center"
                 type="number"
                 value={heightInches}
                 onChange={(e) => setHeightInches(e.target.value)}
                 placeholder="height in inches"
             />
 
-            <input
+            <input className="border border-gray-400 rounded-lg px-3 py-2 text-center"
                 type="number"
                 value={weight}
                 onChange={(e) => setWeight(e.target.value)}
                 placeholder="Weight in pounds"
             />
 
-            <select value={activityLevel}
+            <select className="border border-gray-400 rounded-lg px-3 py-2 text-center" value={activityLevel}
                 onChange={(e) => setActivityLevel(e.target.value)}>
                 <option value="low">Low</option>
                 <option value="moderate">Moderate</option>
                 <option value="high">High</option>
             </select>
-            <button onClick={handleSumbit}>Set my Goal</button>
+            <button className="bg-sky-200 rounded-lg px-8 py-2 self-center" onClick={handleSumbit}>Set my Goal</button>
         </div>
     )
 }
