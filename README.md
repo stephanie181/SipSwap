@@ -4,5 +4,5 @@ This program is a water intake tracker for people who struggle to drink enough w
 ---
 
 ## Videos
-- [Code Demo](https://www.youtube.com/watch?v=...)
-- [Code Walkthrough](https://www.youtube.com/watch?v=...)
+- [Code Demo](https://www.youtube.com/watch?v=iPaIfL8KEHI)
+- [Code Walkthrough](https://www.youtube.com/watch?v=doBWveDri0Y)

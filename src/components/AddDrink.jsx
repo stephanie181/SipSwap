@@ -1,3 +1,5 @@
+//Created by Stephanie Rodriguez, 12/08/2026. Used Claude ai for tutoring and debugging
+
 import { useState } from "react"
 import calculatorIcon from '../assets/calculator.png'
 

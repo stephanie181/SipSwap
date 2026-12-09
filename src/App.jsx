@@ -1,3 +1,5 @@
+//Created by Stephanie Rodriguez, 12/08/2026. Used Claude ai for tutoring and debugging
+
 import './App.css'
 import Header from './components/Header'
 import OnboardingModal from './components/OnboardingModal'
