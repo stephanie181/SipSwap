@@ -1,5 +1,4 @@
-//Created by Stephanie Rodriguez, 12/08/2026. Used Claude ai for tutoring and debugging
-
+//Created by Stephanie Rodriguez, 12/08/2026.
 const Progress = ({ history }) => {
     const last7Days = Array.from({ length: 7 }, (_, i) => {
         const d = new Date()

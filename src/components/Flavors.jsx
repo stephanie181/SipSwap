@@ -1,5 +1,4 @@
-//Created by Stephanie Rodriguez, 12/08/2026. Used Claude ai for tutoring and debugging
-
+//Created by Stephanie Rodriguez, 12/08/2026.
 const flavorIdeas = [
     { id: 1, emoji: '🍋', name: 'Lemon + Mint', description: 'Fresh and refreshing' },
     { id: 2, emoji: '🌺', name: 'Hibiscus + Orange', description: 'Floral and tangy' },

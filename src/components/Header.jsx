@@ -1,5 +1,4 @@
-//Created by Stephanie Rodriguez, 12/08/2026. Used Claude ai for tutoring and debugging
-
+//Created by Stephanie Rodriguez, 12/08/2026.
 const Header = ({ activeTab, setActiveTab, dailyGoal }) => {
     return (
         <nav className="flex justify-between items-center p-4 bg-white shadow">
