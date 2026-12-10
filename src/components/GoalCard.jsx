@@ -1,10 +1,15 @@
-//Created by Stephanie Rodriguez, 12/08/2026.
+/* Goal card for the Today tab. Shows today's date, a progress ring
+ * with ounces drunk vs. the daily goal and the percent complete, and
+ * an Edit Goal button. */
+
 const GoalCard = ({ dailyGoal, total, setDailyGoal }) => {
     const dateLabel = new Date().toLocaleDateString([], {
         weekday: 'long',
         month: 'long',
         day: 'numeric'
     })
+    // Percent math and goal ring (conic-gradient) written by me. Claude AI (Anthropic) tutored me
+    // on how the ring works, but I wrote and tested the code myself. Dec 2026.
     const percent = Math.min(100, Math.round(total / dailyGoal * 100))
     return (
         <div className="bg-white rounded-xl shadow p-6 m-4">

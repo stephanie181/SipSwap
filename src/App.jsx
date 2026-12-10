@@ -1,4 +1,7 @@
-//Created by Stephanie Rodriguez, 12/08/2026. Used Claude ai for tutoring and debugging
+/* Main app component for SipSwap. Holds the app's state (active tab,
+ * daily goal, and drinks list), saves it to localStorage, and resets
+ * the drinks each new day. Shows the onboarding modal for first-time
+ * users and switches between the Today, Flavors, and Progress tabs. */
 
 import './App.css'
 import Header from './components/Header'
@@ -17,6 +20,9 @@ const App = () => {
   const [activeTab, setActiveTab] = useState('today')
   const [selectedFlavor, setSelectedFlavor] = useState(null)
   const [dailyGoal, setDailyGoal] = useState(() => {
+    
+    // localStorage saving/loading and daily drink reset written by me. Claude AI (Anthropic) tutored me
+    // to understand and review the idea for the first few, then I repeated the same pattern on my own for the rest. Dec 2026.
     const saved = localStorage.getItem('dailyGoal')
     return saved ? Number(saved) : null
   })
@@ -68,10 +74,12 @@ const App = () => {
 
   const total = drinks.reduce((sum, drink) => sum + drink.ounces, 0)
   const waterTotal = drinks.filter((drink) => drink.name.endsWith('Water')).reduce((sum, drink) => sum + drink.ounces, 0)
+  // The math: 39g of sugar / 12oz can of coca cola = 3.25g per oz
+  // Source: "How Much Sugar Is in Soda? A Complete Guide to Sugar, Serving Sizes, and Smarter Choices" - Sprecher Brewery url: https://sprecherbrewery.com/blogs/resources/how-much-sugar-is-in-soda-a-complete-guide-to-sugar-serving-sizes
   const sugarGrams = Math.round(waterTotal * 3.25)
 
   useEffect(() => {
-    if(dailyGoal === null) {
+    if (dailyGoal === null) {
       return
     }
     setHistory((prev) => ({

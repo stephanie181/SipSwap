@@ -1,4 +1,7 @@
-//Created by Stephanie Rodriguez, 12/08/2026.
+/* Today's Drinks list. Shows each drink logged today with its amount
+ * and a delete button, which is a trash icon to remove it. */
+
+// trash can / delete icon. Creator: bqlqn. Source: Flaticon. url: https://www.flaticon.com/free-icons/delete
 import trashIcon from '../assets/trash.png'
 const DrinkList = ({ drinks, deleteDrink }) => {
   return (

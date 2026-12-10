@@ -1,6 +1,9 @@
-//Created by Stephanie Rodriguez, 12/08/2026.
+/* Add a Drink card. Lets the user pick Water or Other, add a drink with
+ * the preset +8, +12, or +16 oz buttons, or enter a custom amount. */
+
 
 import { useState } from "react"
+// calculator icon, creator: srip. Source: Flaticon. url: https://www.flaticon.com/free-icons/calculator
 import calculatorIcon from '../assets/calculator.png'
 
 const AddDrink = ({ addDrink, selectedFlavor, setSelectedFlavor }) => {

@@ -1,4 +1,15 @@
-//Created by Stephanie Rodriguez, 12/08/2026.
+/* Progress tab. Uses the history prop (water, goal, and sugar saved for
+ * each day) to show:
+ *  - total sugar skipped over the last 7 days
+ *  - current streak of days in a row that met the water goal (today
+ *    only counts once its goal is met, so the streak doesn't drop to
+ *    0 in the morning)
+ *  - a bar chart of the last 7 days, where each bar's height is the
+ *    percent of that day's goal reached (capped at 100%) */
+
+
+// Last 7 days, sugar total, and streak logic written by me. Claude AI (Anthropic) tutored me
+// on the concepts that were tricky and gave more detailed explanations, but I wrote and tested the code myself. Dec 2026.
 const Progress = ({ history }) => {
     const last7Days = Array.from({ length: 7 }, (_, i) => {
         const d = new Date()

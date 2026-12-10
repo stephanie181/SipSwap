@@ -1,4 +1,7 @@
-//Created by Stephanie Rodriguez, 12/08/2026.
+/* Onboarding modal shown to first time users. Asks for weight, age,
+ * height, and activity level, shows an error if an input is empty,
+ * and calculates a personalized daily water goal. */
+
 import { useState } from "react"
 
 const OnboardingModal = ({ setDailyGoal }) => {
@@ -13,6 +16,13 @@ const OnboardingModal = ({ setDailyGoal }) => {
             setError("Please enter your weight and age")
             return
         }
+
+        // Daily water goal formula (in oz): weight x age multiplier + activity extra.
+        // Started from the common saying "drink half your body weight in oz"; I added age as a factor.
+        // Age multiplier: under 30 = 0.6, 30-55 = 0.55, over 55 = 0.5.
+        // Activity extra: low = 0, moderate = +12 oz, high = +24 oz.
+        // Source: the formula and its numbers were developed with Claude AI (Anthropic), Dec 2026.
+        // I wrote the code myself from Claude's explanation.
 
         let activityExtra = 0
         if (activityLevel === 'moderate') {

@@ -1,5 +1,8 @@
-//Created by Stephanie Rodriguez, 12/08/2026.
-const flavorIdeas = [
+/* Flavors tab. Shows a grid of flavor ideas for water (emoji, name,
+ * and short description). Each card has a "Try this" button that
+ * sends the flavor name to App through the tryFlavor prop. */
+ 
+ const flavorIdeas = [
     { id: 1, emoji: '🍋', name: 'Lemon + Mint', description: 'Fresh and refreshing' },
     { id: 2, emoji: '🌺', name: 'Hibiscus + Orange', description: 'Floral and tangy' },
     { id: 3, emoji: '🥒', name: 'Cucumber + Lime', description: 'Light and crisp' },

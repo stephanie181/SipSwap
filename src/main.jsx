@@ -1,6 +1,9 @@
-/*Created by Stephanie Rodriguez, 12/08/2026. Used Claude ai for tutoring and debugging
-  A water tracking app for those who struggle to drink enough water everyday
-  app gives personalized goal based off personal info from user*/
+/* Program name: SipSwap
+  Author: Stephanie Rodriguez, 
+  Created: 12/02/2026. 
+  AI Use: Used Claude AI for tutoring and debugging
+  Description: A water tracking app for those who struggle to drink enough water every day. app gives personalized goal based on personal info from user
+ */
 
 import { StrictMode } from 'react'
 import { createRoot } from 'react-dom/client'

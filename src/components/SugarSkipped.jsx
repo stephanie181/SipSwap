@@ -1,4 +1,7 @@
-//Created by Stephanie Rodriguez, 12/08/2026.
+/* Sugar Skipped Today card. Displays how many grams of sugar the user
+ * has skipped today by drinking water instead of sugary drinks. The
+ * total is calculated in App and passed in through the sugarGrams prop. */
+
 const SugarSkipped = ({ sugarGrams }) => {
     return (
         <div className="text-center font-mono bg-white rounded-xl shadow p-6 m-4 md:w-1/3">

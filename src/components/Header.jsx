@@ -1,4 +1,6 @@
-//Created by Stephanie Rodriguez, 12/08/2026.
+/* Header component. Shows the app title and the Today, Flavors, and
+ * Progress tabs, with an underline on the active tab. */
+
 const Header = ({ activeTab, setActiveTab, dailyGoal }) => {
     return (
         <nav className="flex justify-between items-center p-4 bg-white shadow">
